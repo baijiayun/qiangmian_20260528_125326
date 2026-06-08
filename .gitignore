@@ -1,0 +1,73 @@
+# ========================
+# Python 编译/缓存文件
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+*.egg
+
+# ========================
+# 虚拟环境（一定要忽略）
+# ========================
+venv/
+.venv/
+env/
+.env/
+ENV/
+env.bak/
+venv.bak/
+.virtualenvs/
+
+# ========================
+# PyCharm / IDE 配置
+# ========================
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+.history/
+
+# ========================
+# 数据、模型、日志、输出（占空间大，不提交）
+# ========================
+data/
+raw_data/
+seg_data/
+weights/
+checkpoints/
+output/
+runs/
+logs/
+*.log
+*.csv
+*.xlsx
+*.txt
+
+# ========================
+# 系统文件
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# 环境变量/密钥（安全）
+# ========================
+.env
+.env.local
